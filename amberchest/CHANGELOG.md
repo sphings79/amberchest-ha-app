@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.3.2 - 2026-12-07
+
+- Follows AmberChest 2.3.2. See the
+  [release notes](https://github.com/sphings79/amberchest/releases/tag/v2.3.2) for what changed in the application.
+
 ## 2.3.1 - 2026-11-22
 
 - Follows AmberChest 2.3.1. See the
